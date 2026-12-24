@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "product": "WinInfoSC",
+  "version": "0.1.0",
+  "family": "win10+",
+  "arch": "x64",
+  "target_triple": "x86_64-pc-windows-gnu",
+  "min_nt_version": "10.0",
+  "built_at": "2026-12-23T07:07:14.421+00:00",
+  "rustc": "unknown",
+  "files": [
+    {
+      "path": "Everything-x64.exe",
+      "sha256": "35cefe4bc4a98ad73dda4444c700aac9f749efde8f9de6a643a57a5b605bd4e7",
+      "size_bytes": 2265096
+    },
+    {
+      "path": "Everything-x86.exe",
+      "sha256": "23b985ff329dd971e785bde1fd05f5e6e26e67ac9f2a24c7a87973a961a128fd",
+      "size_bytes": 1782952
+    },
+    {
+      "path": "README.md",
+      "sha256": "bbc6d614452b6386594f2b4c89936fa28af47e322e8edede7055c9707fd23f55",
+      "size_bytes": 8261
+    },
+    {
+      "path": "USAGE.md",
+      "sha256": "54eff26c80962593e2d7668727f0799237aa6f5d51d3cc3059d9f8c94d29668f",
+      "size_bytes": 108702
+    },
+    {
+      "path": "WinInfoSC-Legacy.bat",
+      "sha256": "c145d2031410dc52c7099915510a98ecfcbde5b48a37dae5bcadbb5d1a80b721",
+      "size_bytes": 47150
+    },
+    {
+      "path": "WinInfoSC.bat",
+      "sha256": "67dfae65ed2e83d3755336eb64ecd62c392d406e17e5a95b8f83d892e0cf1438",
+      "size_bytes": 5629
+    },
+    {
+      "path": "assets/logo-cat.ico",
+      "sha256": "dd252791b0318e677b35c0d427ed4a3df6324f59a231d8a5a1a78e97ac8bd79e",
+      "size_bytes": 102991
+    },
+    {
+      "path": "assets/logo-cat.png",
+      "sha256": "77765008ed7f2f8a60c04dbd7aa59716c6e2a663de7e1b2c27f60c2582b13730",
+      "size_bytes": 60659
+    },
+    {
+      "path": "collect_ext.ps1",
+      "sha256": "7d2dfa076d5b58d40561935c91ebb978fd838d88e8d525d597b4bb4370c32fb4",
+      "size_bytes": 3308
+    },
+    {
+      "path": "es.exe",
+      "sha256": "8c587e772d195c6ed563c8122a65f132f6a92ed44936bb6ab7dc1d59fc2f20ef",
+      "size_bytes": 110920
+    },
+    {
+      "path": "wininfosc-gui.exe",
+      "sha256": "c6576d1adeb047aebd2c03057989a323ebc66462e78fecb9047f355fc4f7fe4d",
+      "size_bytes": 7202304
+    },
+    {
+      "path": "wininfosc.exe",
+      "sha256": "3b0371c401eb39918599e0d95c28d098aedf9ee62b01aca74b419a70ce58c1ea",
+      "size_bytes": 7016448
+    },
+    {
+      "path": "使用说明.txt",
+      "sha256": "f74ed27ec047bb6b0cefc2cb1b5e2366bef17a19723134aa8ed0611dab82baf5",
+      "size_bytes": 18768
+    }
+  ]
+}

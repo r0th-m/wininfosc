@@ -1,0 +1,14 @@
+0170601e27117e9639851a969240b959  Everything-x64.exe
+e83931d6e605c69bdb1c0e44863c95b2  Everything-x86.exe
+6217388a8d3d1cae25790ddb0ab83ff3  README.md
+6d5bd950a4e4d8a508641b62b37a691b  USAGE.md
+41d687b50b2c41655724ec74daf08254  WinInfoSC-Legacy.bat
+90a2c321e1a149b6d9763f6f53219688  WinInfoSC.bat
+2c511087a6247599458dec4584ac4e04  assets/logo-cat.ico
+331da293c7867d883fd90f459f1328af  assets/logo-cat.png
+c6facee708c15f984938e7e226d00e4d  build-info.json
+bae8bc71b33fa291919294d944688767  collect_ext.ps1
+e5c648e0fbb75e3878fc33e652477bec  es.exe
+b16d7ac0fae65af588ca6ed454c94d07  wininfosc-gui.exe
+ac49742f6480b3fdada168d62076db8c  wininfosc.exe
+51780826352c30b278241a647074c430  使用说明.txt
